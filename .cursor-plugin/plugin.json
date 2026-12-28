@@ -1,0 +1,14 @@
+{
+  "name": "carded",
+  "displayName": "Carded",
+  "version": "1.0.0",
+  "description": "Ask what a Pokémon card is worth and get the price for the exact printing and condition, raw or graded. Free, read only, no account.",
+  "author": {
+    "name": "Carded",
+    "email": "hello@carded.gg"
+  },
+  "homepage": "https://carded.gg",
+  "license": "MIT",
+  "keywords": ["pokemon cards", "pokemon card prices", "pokemon tcg", "trading cards", "card prices", "graded cards", "collectibles"],
+  "logo": "assets/icon.png"
+}
